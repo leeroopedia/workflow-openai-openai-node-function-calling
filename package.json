@@ -1,0 +1,31 @@
+{
+  "name": "workflow-openai-openai-node-function-calling",
+  "version": "1.0.0",
+  "description": "OpenAI function calling (tool use) workflow — manual loops, automated runTools(), and Responses API streaming",
+  "main": "dist/scripts/run-example.js",
+  "scripts": {
+    "build": "tsc",
+    "example:manual": "npx ts-node examples/manual-loop.ts",
+    "example:zod": "npx ts-node examples/automated-zod.ts",
+    "example:plain": "npx ts-node examples/automated-plain.ts",
+    "example:responses": "npx ts-node examples/responses-api.ts",
+    "start": "npx ts-node scripts/run-example.ts"
+  },
+  "keywords": [
+    "openai",
+    "function-calling",
+    "tool-use",
+    "llm",
+    "chat-completions",
+    "zod"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.80.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
